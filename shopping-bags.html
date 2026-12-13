@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeete Shopping Bags | Custom Printed Bags</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .bags-page {
+            width: min(1180px, 90%);
+            margin: 0 auto;
+            padding: 130px 0 80px;
+        }
+
+        .bags-header {
+            max-width: 720px;
+            margin-bottom: 48px;
+        }
+
+        .bags-header .eyebrow {
+            margin-bottom: 12px;
+            color: var(--accent);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .bags-header h1 {
+            margin-bottom: 18px;
+            color: var(--ink);
+            font-size: clamp(2.2rem, 5vw, 4.2rem);
+            line-height: 1.05;
+        }
+
+        .bags-header p {
+            color: var(--muted);
+            font-size: 1.08rem;
+            line-height: 1.75;
+        }
+
+        .bag-showcase {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            overflow: hidden;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            backdrop-filter: blur(16px);
+        }
+
+        .bag-showcase img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 540px;
+            object-fit: cover;
+        }
+
+        .bag-content {
+            padding: 38px;
+        }
+
+        .bag-content > i {
+            margin-bottom: 20px;
+            color: var(--accent);
+            font-size: 2rem;
+        }
+
+        .bag-content h2 {
+            margin: 0 0 14px;
+            color: var(--ink);
+            font-size: 1.8rem;
+        }
+
+        .bag-content h2::after {
+            display: none;
+        }
+
+        .bag-content > p {
+            color: var(--muted);
+            line-height: 1.75;
+        }
+
+        .bag-features {
+            display: grid;
+            gap: 14px;
+            margin-top: 28px;
+        }
+
+        .bag-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding-top: 14px;
+            border-top: 1px solid var(--line);
+        }
+
+        .bag-feature i {
+            margin-top: 3px;
+            color: var(--accent);
+        }
+
+        .bag-feature h3 {
+            margin-bottom: 4px;
+            color: var(--ink);
+            font-size: 0.98rem;
+        }
+
+        .bag-feature p {
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .order-panel {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+            margin-top: 24px;
+            padding: 28px;
+            background: rgba(32, 217, 232, 0.08);
+            border: 1px solid rgba(32, 217, 232, 0.35);
+            border-radius: 12px;
+        }
+
+        .order-panel h2 {
+            margin: 0 0 8px;
+            color: var(--ink);
+            font-size: 1.45rem;
+        }
+
+        .order-panel h2::after {
+            display: none;
+        }
+
+        .order-panel p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .order-panel strong {
+            color: var(--ink);
+        }
+
+        .order-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            flex: 0 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 28px;
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 760px) {
+            .bag-showcase {
+                grid-template-columns: 1fr;
+            }
+
+            .bag-showcase img {
+                min-height: 360px;
+                max-height: 560px;
+            }
+
+            .bag-content {
+                padding: 28px;
+            }
+
+            .order-panel {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .order-actions,
+            .order-actions .btn {
+                width: 100%;
+            }
+
+            .order-actions .btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="neural-canvas"></canvas>
+
+    <header>
+        <a class="logo" href="index.html" aria-label="Jeete website">
+            <img src="images/logo.png" alt="">
+            <span>Jeete website</span>
+        </a>
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="bags-page">
+        <div class="bags-header">
+            <p class="eyebrow">Jeete Barghar Printing Press</p>
+            <h1>Branded bags that carry your identity.</h1>
+            <p>Make every delivery, purchase, and event memorable with customized shopping bags designed for local businesses, boutiques, organizations, and special occasions.</p>
+        </div>
+
+        <article class="bag-showcase">
+            <img src="images/bag1.jpg" alt="Custom printed red shopping bag">
+            <div class="bag-content">
+                <i class="fas fa-shopping-bag"></i>
+                <h2>Custom Printed Shopping Bags</h2>
+                <p>We create practical, eye-catching bags with your business name, logo, contact details, campaign message, or event artwork.</p>
+                <div class="bag-features">
+                    <div class="bag-feature">
+                        <i class="fas fa-pen-nib"></i>
+                        <div>
+                            <h3>Custom artwork</h3>
+                            <p>Share your logo, colors, text, or idea for a tailored design.</p>
+                        </div>
+                    </div>
+                    <div class="bag-feature">
+                        <i class="fas fa-store"></i>
+                        <div>
+                            <h3>Made for businesses</h3>
+                            <p>Ideal for shops, boutiques, restaurants, events, and organizations.</p>
+                        </div>
+                    </div>
+                    <div class="bag-feature">
+                        <i class="fas fa-boxes-stacked"></i>
+                        <div>
+                            <h3>Order to your needs</h3>
+                            <p>Discuss quantity, size, colors, print, finishing, and delivery timing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <section class="order-panel" aria-labelledby="order-title">
+            <div>
+                <h2 id="order-title">Ready to order custom bags?</h2>
+                <p>Call or message <strong>+977 9749757497</strong> to discuss your bag design and quantity.</p>
+            </div>
+            <div class="order-actions">
+                <a class="btn primary" href="tel:+9779749757497"><i class="fas fa-phone"></i> Order Now</a>
+                <a class="btn secondary" href="https://wa.me/9779749757497" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </section>
+
+        <a class="back-link" href="index.html#services"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

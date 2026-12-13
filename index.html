@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeete Tharu | Portfolio & Printing Press</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Neural Network Background Canvas -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <header>
+        <a class="logo" href="#home" aria-label="Jeete website">
+            <img src="images/logo.png" alt="">
+            <span>Jeete Portfolio</span>
+        </a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Printing Services</a>
+            <a href="#cv">CV & Works</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-datetime" aria-label="Nepal date and time">
+            <span id="nepali-date"></span>
+            <span id="nepal-time"></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Jeete Tharu</span></h1>
+            <p class="tagline">Software Engineer | Web Developer | Graphic Designer | Entrepreneur</p>
+            <div class="social-links">
+                <a class="social-link social-facebook" href="https://www.facebook.com/Jeetu.57497" target="_blank" rel="noopener noreferrer" aria-label="Visit Facebook Profile">
+                    <span class="social-icon"><i class="fab fa-facebook-f"></i></span>
+                    <span class="social-divider"></span>
+                    <span class="social-label">Facebook Profile</span>
+                </a>
+                <a class="social-link social-youtube" href="https://www.youtube.com/@JeeteChaudhary" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube Channel">
+                    <span class="social-icon"><i class="fab fa-youtube"></i></span>
+                    <span class="social-divider"></span>
+                    <span class="social-label">YouTube Channel</span>
+                </a>
+            </div>
+            <div class="cta-buttons">
+                <a href="#cv" class="btn primary">View & Download CV</a>
+                <a href="#services" class="btn secondary">Explore Printing Press</a>
+            </div>
+        </div>
+        <div class="hero-img-container">
+            <!-- Floating cutout image style -->
+            <img src="images/pp.jpg" alt="Jeete Tharu" class="floating-photo" onerror="this.src='https://via.placeholder.com/300x400?text=Jeete+Tharu'">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Education & Background</h3>
+                <p>B.Tech in IT graduate from Lumbini Technological University. Working as an IT Assistant at Smart IT Solutions and Computer Lab Assistant Teacher at Deep Ocean Academy.</p>
+            </div>
+            <a class="about-card about-card-link" href="printing-services.html">
+                <i class="fas fa-print"></i>
+                <h3>Jeete Barghar Printing Press</h3>
+                <p>Owner of a professional printing press located in Banke, Nepal, delivering high-quality business and creative printing solutions.</p>
+                <span class="card-link">Explore printing services <i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Printing Services Section -->
+    <section id="services" class="services-section">
+        <h2>Jeete Barghar Printing Press Services</h2>
+        <p class="section-desc">We deliver top-notch graphic design and commercial printing services tailored to your needs.</p>
+        <div class="services-grid">
+            <a class="service-box service-box-link" href="invitation-cards.html">
+                <i class="fas fa-id-card"></i>
+                <h3>Invitation Cards</h3>
+                <p>Custom wedding, event, and party invitation cards designed to perfection.</p>
+                <span class="card-link">View invitation designs <i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <a class="service-box service-box-link" href="shopping-bags.html">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>Shopping Bags</h3>
+                <p>Branded, eco-friendly customized shopping bags for businesses and boutiques.</p>
+                <span class="card-link">View shopping bag work <i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <a class="service-box service-box-link" href="designing-solutions.html">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Designing Solutions</h3>
+                <p>Professional logo design, branding, flyers, banners, and digital graphics.</p>
+                <span class="card-link">View design work <i class="fas fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <a class="service-box service-box-link" href="#other-printing">
+                <i class="fas fa-print"></i>
+                <h3>Other Printing Services</h3>
+                <p>High-resolution flex prints, visiting cards, menu cards, booklets, and document printing.</p>
+                <span class="card-link">Explore other print services <i class="fas fa-arrow-down"></i></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Other Printing Services -->
+    <section id="other-printing" class="other-printing-section">
+        <div class="other-printing-inner">
+            <p class="other-printing-eyebrow">More ways to make an impression</p>
+            <h2>Other Printing Services</h2>
+            <p class="other-printing-intro">From large-format displays to useful business and everyday prints, we can help with the details.</p>
+
+            <article class="other-printing-feature">
+                <div class="other-printing-feature-copy">
+                    <span class="other-printing-icon"><i class="fas fa-print" aria-hidden="true"></i></span>
+                    <div>
+                        <h3>High-resolution flex prints</h3>
+                        <p>Make your message stand out with vivid, large-format printing on durable material for indoor and outdoor use.</p>
+                    </div>
+                </div>
+                <ul class="other-printing-list">
+                    <li><i class="fas fa-check" aria-hidden="true"></i>Shop signboards for your business</li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i>Event backdrops and stage displays</li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i>Roll-up standees for promotions</li>
+                    <li><i class="fas fa-check" aria-hidden="true"></i>Durable indoor and outdoor material</li>
+                </ul>
+            </article>
+
+            <div class="other-printing-grid">
+                <article class="other-printing-card">
+                    <span class="other-printing-icon"><i class="fas fa-address-card" aria-hidden="true"></i></span>
+                    <h3>Visiting Cards</h3>
+                    <p>Make a professional first impression with custom business cards.</p>
+                    <ul>
+                        <li>Standard and premium options</li>
+                        <li>Custom layouts and branding</li>
+                        <li>Clear, quality-focused print</li>
+                    </ul>
+                </article>
+                <article class="other-printing-card">
+                    <span class="other-printing-icon"><i class="fas fa-utensils" aria-hidden="true"></i></span>
+                    <h3>Menu Cards</h3>
+                    <p>Present your food and drinks in a clear, attractive menu.</p>
+                    <ul>
+                        <li>Custom menu design</li>
+                        <li>Easy-to-read layouts</li>
+                        <li>Suitable for cafes and restaurants</li>
+                    </ul>
+                </article>
+                <article class="other-printing-card">
+                    <span class="other-printing-icon"><i class="fas fa-book-open" aria-hidden="true"></i></span>
+                    <h3>Booklets</h3>
+                    <p>Bring your products, services, or information together.</p>
+                    <ul>
+                        <li>Multi-page layout support</li>
+                        <li>Brochure and catalogue formats</li>
+                        <li>Consistent design and printing</li>
+                    </ul>
+                </article>
+                <article class="other-printing-card">
+                    <span class="other-printing-icon"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                    <h3>Document Printing</h3>
+                    <p>Get everyday documents printed neatly and clearly.</p>
+                    <ul>
+                        <li>Text and graphic documents</li>
+                        <li>Single or multiple pages</li>
+                        <li>Convenient local service</li>
+                    </ul>
+                </article>
+            </div>
+            <p class="other-printing-note">Need something not listed? <a href="tel:+9779749757497">Call 9749757497</a> or <a href="https://wa.me/9779749757497" target="_blank" rel="noopener noreferrer">message us at 9749757497</a>.</p>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv-section">
+        <h2>Curriculum Vitae</h2>
+        <div class="cv-container">
+            <div class="cv-preview">
+                <p class="cv-eyebrow">Professional profile</p>
+                <h3>Jeete Tharu <span>·</span> CV Summary</h3>
+                <div class="cv-details">
+                    <p><strong>Location</strong><span>Baijanath-7, Pedari, Banke, Nepal</span></p>
+                    <p><strong>Contact</strong><span>+977-9749757497</span></p>
+                    <p><strong>Email</strong><span>tharujeete@gmail.com</span></p>
+                    <p><strong>Qualification</strong><span>B.Tech in IT, Lumbini Technological University</span></p>
+                </div>
+                <div class="cv-buttons">
+                    <a href="CV.pdf" download class="btn primary"><i class="fas fa-download"></i> Download Full CV (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <p class="contact-eyebrow">Let’s work together</p>
+        <h2>Get In Touch</h2>
+        <p class="contact-intro">Have a project, print order, or idea in mind? Reach out and let’s create something useful and memorable.</p>
+        <div class="contact-info">
+            <a href="https://maps.google.com/?q=Baijanath-7,+Pedari,+Banke,+Nepal" target="_blank" rel="noopener">
+                <i class="fas fa-location-dot"></i>
+                <span><strong>Location</strong>Baijanath Rural Municipality-7, Pedari, Banke, Nepal</span>
+            </a>
+            <a href="tel:+9779749757497">
+                <i class="fas fa-phone"></i>
+                <span><strong>Call me</strong>+977-9749757497</span>
+            </a>
+            <a href="mailto:tharujeete@gmail.com">
+                <i class="fas fa-envelope"></i>
+                <span><strong>Email me</strong>tharujeete@gmail.com</span>
+            </a>
+        </div>
+        <div class="contact-availability"><span></span> Available for freelance projects and printing orders</div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Jeete Tharu. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/nepali-date-converter@3.4.2/dist/nepali-date-converter.umd.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

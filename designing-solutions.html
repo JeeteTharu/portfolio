@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeete Designing Solutions | Logo & Brand Design</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .design-page {
+            width: min(1180px, 90%);
+            margin: 0 auto;
+            padding: 130px 0 80px;
+        }
+
+        .design-page-header {
+            max-width: 720px;
+            margin-bottom: 48px;
+        }
+
+        .design-page-header .eyebrow {
+            margin-bottom: 12px;
+            color: var(--accent);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .design-page-header h1 {
+            margin-bottom: 18px;
+            color: var(--ink);
+            font-size: clamp(2.2rem, 5vw, 4.2rem);
+            line-height: 1.05;
+        }
+
+        .design-page-header p {
+            color: var(--muted);
+            font-size: 1.08rem;
+            line-height: 1.75;
+        }
+
+        .design-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .design-work {
+            overflow: hidden;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            backdrop-filter: blur(16px);
+        }
+
+        .design-work.featured {
+            grid-column: span 2;
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+        }
+
+        .design-work img {
+            display: block;
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+        }
+
+        .design-work.featured img {
+            height: 100%;
+            min-height: 390px;
+        }
+
+        .design-work-content {
+            padding: 30px;
+        }
+
+        .design-work-content i {
+            margin-bottom: 18px;
+            color: var(--accent);
+            font-size: 1.8rem;
+        }
+
+        .design-work h2 {
+            margin: 0 0 12px;
+            color: var(--ink);
+            font-size: 1.4rem;
+        }
+
+        .design-work h2::after {
+            display: none;
+        }
+
+        .design-work p {
+            color: var(--muted);
+            line-height: 1.75;
+        }
+
+        .design-services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .design-service {
+            padding: 22px;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+        }
+
+        .design-service i {
+            margin-bottom: 14px;
+            color: var(--accent);
+            font-size: 1.4rem;
+        }
+
+        .design-service h3 {
+            margin-bottom: 8px;
+            color: var(--ink);
+            font-size: 1rem;
+        }
+
+        .design-service p {
+            color: var(--muted);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .order-panel {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+            margin-top: 24px;
+            padding: 28px;
+            background: rgba(32, 217, 232, 0.08);
+            border: 1px solid rgba(32, 217, 232, 0.35);
+            border-radius: 12px;
+        }
+
+        .order-panel h2 {
+            margin: 0 0 8px;
+            color: var(--ink);
+            font-size: 1.45rem;
+        }
+
+        .order-panel h2::after {
+            display: none;
+        }
+
+        .order-panel p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .order-panel strong {
+            color: var(--ink);
+        }
+
+        .order-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            flex: 0 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 28px;
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 700px) {
+            .design-page {
+                padding-top: 110px;
+            }
+
+            .design-gallery,
+            .design-work.featured {
+                grid-template-columns: 1fr;
+            }
+
+            .design-work.featured {
+                grid-column: span 1;
+            }
+
+            .design-work.featured img {
+                min-height: 280px;
+                height: 280px;
+            }
+
+            .design-services {
+                grid-template-columns: 1fr;
+            }
+
+            .order-panel {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .order-actions,
+            .order-actions .btn {
+                width: 100%;
+            }
+
+            .order-actions .btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="neural-canvas"></canvas>
+
+    <header>
+        <a class="logo" href="index.html" aria-label="Jeete website">
+            <img src="images/logo.png" alt="">
+            <span>Jeete website</span>
+        </a>
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="design-page">
+        <div class="design-page-header">
+            <p class="eyebrow">Jeete Designing Solutions</p>
+            <h1>Brand ideas with a clear visual identity.</h1>
+            <p>Custom logo design and digital artwork for businesses, events, organizations, and personal brands. Every design is shaped around your story, audience, and purpose.</p>
+        </div>
+
+        <div class="design-gallery">
+            <article class="design-work">
+                <img src="images/logo-2.jpg" alt="Green leaf and letter logo design">
+                <div class="design-work-content">
+                    <i class="fas fa-leaf"></i>
+                    <h2>Logo Design & Brand Identity</h2>
+                    <p>Distinctive marks built to make a brand memorable. We develop the symbol, color direction, typography, and visual style needed for a consistent identity across print and digital media.</p>
+                </div>
+            </article>
+
+            <article class="design-work">
+                <img src="images/logo-1.jpg" alt="Elegant gold letter logo design">
+                <div class="design-work-content">
+                    <i class="fas fa-pen-nib"></i>
+                    <h2>Elegant Custom Logos</h2>
+                    <p>Clean, meaningful logo concepts for shops, professionals, events, and new businesses. Your final design is prepared for social media, signage, packaging, and print.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="design-services">
+            <div class="design-service">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Concept Development</h3>
+                <p>Ideas, references, and visual directions shaped around your goals.</p>
+            </div>
+            <div class="design-service">
+                <i class="fas fa-palette"></i>
+                <h3>Color & Typography</h3>
+                <p>A consistent visual language that makes your work recognizable.</p>
+            </div>
+            <div class="design-service">
+                <i class="fas fa-file-export"></i>
+                <h3>Ready-to-Use Files</h3>
+                <p>Designs prepared for social media, printing, signage, and sharing.</p>
+            </div>
+        </div>
+
+        <section class="order-panel" aria-labelledby="design-order-title">
+            <div>
+                <h2 id="design-order-title">Need a design for your brand?</h2>
+                <p>Call or message <strong>+977 9749757497</strong> with your idea, business name, and preferred style.</p>
+            </div>
+            <div class="order-actions">
+                <a class="btn primary" href="tel:+9779749757497"><i class="fas fa-phone"></i> Order Now</a>
+                <a class="btn secondary" href="https://wa.me/9779749757497" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </section>
+
+        <a class="back-link" href="index.html#services"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

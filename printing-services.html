@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeete Barghar Printing Press | Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .services-page {
+            width: min(1180px, 90%);
+            margin: 0 auto;
+            padding: 130px 0 80px;
+        }
+
+        .services-page-header {
+            max-width: 720px;
+            margin-bottom: 48px;
+        }
+
+        .services-page-header .eyebrow {
+            margin-bottom: 12px;
+            color: var(--accent);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .services-page-header h1 {
+            margin-bottom: 18px;
+            color: var(--ink);
+            font-size: clamp(2.2rem, 5vw, 4.2rem);
+            line-height: 1.05;
+        }
+
+        .services-page-header p {
+            color: var(--muted);
+            font-size: 1.08rem;
+            line-height: 1.75;
+        }
+
+        .service-showcase {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .service-item {
+            overflow: hidden;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            backdrop-filter: blur(16px);
+        }
+
+        .service-item.featured {
+            grid-column: span 2;
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+        }
+
+        .service-item img {
+            display: block;
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .service-item.featured img {
+            height: 100%;
+            min-height: 330px;
+        }
+
+        .service-item-content {
+            padding: 28px;
+        }
+
+        .service-item-content i {
+            margin-bottom: 18px;
+            color: var(--accent);
+            font-size: 1.8rem;
+        }
+
+        .service-item h2 {
+            margin: 0 0 12px;
+            color: var(--ink);
+            font-size: 1.35rem;
+        }
+
+        .service-item h2::after {
+            display: none;
+        }
+
+        .service-item p {
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .order-panel {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 28px;
+            margin-top: 24px;
+            padding: 28px;
+            background: rgba(32, 217, 232, 0.08);
+            border: 1px solid rgba(32, 217, 232, 0.35);
+            border-radius: 12px;
+        }
+
+        .order-panel h2 {
+            margin: 0 0 8px;
+            color: var(--ink);
+            font-size: 1.45rem;
+        }
+
+        .order-panel h2::after {
+            display: none;
+        }
+
+        .order-panel p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .order-panel strong {
+            color: var(--ink);
+        }
+
+        .order-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            flex: 0 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 28px;
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        @media (max-width: 700px) {
+            .services-page {
+                padding-top: 110px;
+            }
+
+            .service-showcase,
+            .service-item.featured {
+                grid-template-columns: 1fr;
+            }
+
+            .service-item.featured {
+                grid-column: span 1;
+            }
+
+            .service-item.featured img {
+                min-height: 250px;
+                height: 250px;
+            }
+
+            .order-panel {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .order-actions,
+            .order-actions .btn {
+                width: 100%;
+            }
+
+            .order-actions .btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="neural-canvas"></canvas>
+
+    <header>
+        <a class="logo" href="index.html" aria-label="Jeete website">
+            <img src="images/logo.png" alt="">
+            <span>Jeete website</span>
+        </a>
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="services-page">
+        <div class="services-page-header">
+            <p class="eyebrow">Jeete Barghar Printing Press</p>
+            <h1>Print work made for real moments.</h1>
+            <p>From wedding invitations and branded shopping bags to custom design and high-quality printing, we create polished materials for people, families, and businesses in Banke, Nepal.</p>
+        </div>
+
+        <div class="service-showcase">
+            <article class="service-item featured">
+                <img src="images/bag1.jpg" alt="Custom printed shopping bag">
+                <div class="service-item-content">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h2>Custom Shopping Bags</h2>
+                    <p>Strong, colorful, and branded bags made for shops, events, organizations, and local businesses. Add your name, logo, contact details, or campaign message.</p>
+                </div>
+            </article>
+
+            <article class="service-item">
+                <img src="images/card-1.jpg" alt="Red and gold wedding invitation card design">
+                <div class="service-item-content">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h2>Wedding Invitations</h2>
+                    <p>Traditional and modern invitation cards designed with your names, dates, venue, family details, and preferred colors.</p>
+                </div>
+            </article>
+
+            <article class="service-item">
+                <img src="images/card-2.jpg" alt="Decorative wedding invitation design">
+                <div class="service-item-content">
+                    <i class="fas fa-heart"></i>
+                    <h2>Event Cards</h2>
+                    <p>Beautiful cards for weddings, engagements, birthdays, pujas, festivals, and community events.</p>
+                </div>
+            </article>
+
+            <article class="service-item">
+                <img src="images/card-3.jpg" alt="Colorful custom invitation design">
+                <div class="service-item-content">
+                    <i class="fas fa-paint-brush"></i>
+                    <h2>Creative Design</h2>
+                    <p>Custom layouts, typography, colors, and artwork prepared to match your event, brand, or personal style.</p>
+                </div>
+            </article>
+
+            <article class="service-item">
+                <img src="images/printer1.jpg" alt="Color printer producing printed materials">
+                <div class="service-item-content">
+                    <i class="fas fa-print"></i>
+                    <h2>Professional Printing</h2>
+                    <p>High-resolution printing for visiting cards, flyers, banners, menus, booklets, documents, and other business materials.</p>
+                </div>
+            </article>
+        </div>
+
+        <section class="order-panel" aria-labelledby="order-title">
+            <div>
+                <h2 id="order-title">Ready to place an order?</h2>
+                <p>Call or message <strong>+977 9749757497</strong> to discuss your design, quantity, size, and delivery details.</p>
+            </div>
+            <div class="order-actions">
+                <a class="btn primary" href="tel:+9779749757497"><i class="fas fa-phone"></i> Order Now</a>
+                <a class="btn secondary" href="https://wa.me/9779749757497" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </section>
+
+        <a class="back-link" href="index.html#services"><i class="fas fa-arrow-left"></i> Back to portfolio</a>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
